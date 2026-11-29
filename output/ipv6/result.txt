@@ -1,9 +1,7 @@
 🕘️更新时间,#genre#
-2026-11-28 03:25:08,https://php.jdshipin.com/TVOD/iptv.php$订阅源
+2026-11-30 02:32:41,https://ldncctvwbcdcnc.v.wscdns.com/ldncctvwbcd/cdrmldcctv13_1/index.m3u8$订阅源
 
 📺央视频道,#genre#
-CCTV-5,https://php.jdshipin.com/TVOD/iptv.php$订阅源
-CCTV-5,https://php.jdshipin.com/TVOD/iptv.php$订阅源
 CCTV-13,https://ldncctvwbcdcnc.v.wscdns.com/ldncctvwbcd/cdrmldcctv13_1/index.m3u8$订阅源
 CCTV-13,https://ldncctvwbcdcnc.v.wscdns.com/ldncctvwbcd/cdrmldcctv13_1/index.m3u8$订阅源
 CCTV-14,https://event.pull.hebtv.com/jishi/cp2.m3u8$订阅源
@@ -16,7 +14,6 @@ CCTV-14,https://event.pull.hebtv.com/jishi/cp2.m3u8$订阅源
 🎥咪咕直播,#genre#
 
 🏀体育频道,#genre#
-CCTV-5,https://php.jdshipin.com/TVOD/iptv.php$订阅源
 五星体育,https://cdn.qd.je/163189/wxty$订阅源
 五星体育,https://cdn.qd.je/163189/wxty$订阅源
 足球频道,https://epg.pw/stream/c7df950876e6a1ceb8be74ee86f9f702cebbbae29f1d15124ef8f86fd43161cf.m3u8$订阅源
